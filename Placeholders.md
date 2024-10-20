@@ -49,7 +49,7 @@
 | `%server_remote_version%` | Minecraft version of the default remote server  |
 | `%server_remote_protocol%` | Protocol version of the default remote server  |
 | `%server_remote_auth_type%` | Authentication type of the default remote server |
-| `%server_ram_used%`     | RAM used by the server (in bytes)                |
-| `%server_ram_free%`     | Free RAM available (in bytes)                     |
-| `%server_ram_total%`    | Total RAM allocated (in bytes)                    |
-| `%server_ram_max%`      | Maximum RAM available (in bytes)                  |
+| `%server_ram_used%`     | RAM used by the server                |
+| `%server_ram_free%`     | Free RAM available                     |
+| `%server_ram_total%`    | Total RAM allocated                    |
+| `%server_ram_max%`      | Maximum RAM available                  |
